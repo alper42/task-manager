@@ -2,8 +2,6 @@
 
 Eine **Spring Boot REST API** zur Aufgabenverwaltung mit **KI-gestützten Prioritätsvorschlägen** via Ollama.
 
-> Entwickelt als Portfolio-Projekt um Java/Spring Boot, REST APIs, Docker und LLM-Integration zu demonstrieren.
-
 ---
 
 ## 🛠️ Tech Stack
