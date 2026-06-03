@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      body { font-family: system-ui, sans-serif; background: #f8f8f7; color: #1a1a19; min-height: 100vh; }
+      input, textarea, select, button { font-family: inherit; }
+      :root {
+        --color-background-primary: #ffffff;
+        --color-background-secondary: #f1efe8;
+        --color-background-danger: #fcebeb;
+        --color-text-primary: #1a1a19;
+        --color-text-secondary: #5f5e5a;
+        --color-text-danger: #791f1f;
+        --color-border-tertiary: rgba(0,0,0,0.12);
+        --color-border-secondary: rgba(0,0,0,0.25);
+        --color-border-info: #185fa5;
+        --color-border-danger: #a32d2d;
+        --font-sans: system-ui, sans-serif;
+      }
+      @media (prefers-color-scheme: dark) {
+        body { background: #1a1a19; color: #f1efe8; }
+        :root {
+          --color-background-primary: #2c2c2a;
+          --color-background-secondary: #444441;
+          --color-background-danger: #501313;
+          --color-text-primary: #f1efe8;
+          --color-text-secondary: #b4b2a9;
+          --color-text-danger: #f09595;
+          --color-border-tertiary: rgba(255,255,255,0.1);
+          --color-border-secondary: rgba(255,255,255,0.22);
+          --color-border-info: #85b7eb;
+          --color-border-danger: #f09595;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
