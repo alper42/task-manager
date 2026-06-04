@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-const API_BASE = "http://localhost:8080/api/tasks";
+const API_BASE = "https://task-manager-w655.onrender.com/api/tasks";
 
 const STATUS_COLORS = {
   OPEN: { bg: "#E6F1FB", color: "#0C447C", label: "Offen" },
